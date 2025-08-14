@@ -1,0 +1,102 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #7a7777;
+    color: #000000;
+}
+
+.curriculo {
+    display: flex;
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: #7a7777;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0,0,0,0.6);
+}
+
+.coluna-esquerda {
+    width: 35%;
+    background-color: #460b0b;
+    padding: 20px;
+    color: white;
+}
+
+.coluna-direita {
+    width: 65%;
+    padding: 20px;
+}
+
+.foto {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.foto img {
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid #e01212;
+}
+
+.foto-texto {
+    font-size: 12px;
+    color: #999;
+}
+
+.nome {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.cargo {
+    font-size: 13px;
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+.contato p {
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+h3 {
+    margin-top: 20px;
+    border-bottom: 2px solid #e01212;
+    padding-bottom: 5px;
+    color: #e01212;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.lista-habilidades,
+.lista-info {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-habilidades li,
+.lista-info li {
+    background-color: rgba(255,255,255,0.05);
+    margin: 5px 0;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.coluna-direita section {
+    margin-bottom: 20px;
+}
+
+.coluna-direita ul {
+    padding-left: 20px;
+}
+
+.coluna-direita p, 
+.coluna-direita li {
+    font-size: 14px;
+    line-height: 1.5;
+}
+a{
+    color: grey;
+}
