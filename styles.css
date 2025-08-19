@@ -1,7 +1,7 @@
 body {
     font-family: 'Poppins', sans-serif;
     margin: 0;
-    background-color: #7a7777;
+    background-color: #d6d2d2;
     color: #000000;
 }
 
@@ -9,7 +9,7 @@ body {
     display: flex;
     max-width: 1000px;
     margin: 20px auto;
-    background-color: #7a7777;
+    background-color: #d6d2d2;
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 0 15px rgba(0,0,0,0.6);
@@ -97,6 +97,19 @@ h3 {
     font-size: 14px;
     line-height: 1.5;
 }
+
+/* Informações do link*/
+
 a{
     color: grey;
+    text-decoration: none;
+}
+
+a:visited {
+  color: rgb(0, 0, 0);
+}
+
+a:hover {
+  color: red;
+  text-decoration: underline;
 }
